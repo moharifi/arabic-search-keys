@@ -1,0 +1,15 @@
+{
+  "name": "arabic-search-keys",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "description": "Arabic search normalization with original-text highlight ranges and no dependencies."
+}
